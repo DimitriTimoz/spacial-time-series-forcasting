@@ -201,3 +201,4 @@ if __name__ == "__main__":
     if not os.path.exists(args_metr.output_dir):
         os.makedirs(args_metr.output_dir)
     generate_data(args_metr)
+    
